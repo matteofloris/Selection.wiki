@@ -13,7 +13,7 @@ ALL.chr{CHR}.phase3_shapeit2_mvncall_integrated_v5.20130502.genotypes.vcf.gz.vcf
 `for POP in GBR TSI IBS CEU FIN; do grep $POP integrated_call_samples_v3.20130502.ALL.panel > ${POP}.txt; done`
 
 ### calculate allele frequencies for [GBR TSI IBS CEU FIN]
-`POP=`
+
 `for i in {1..22}`
 `do`
 `vcftools --gzvcf ALL.chr${i}.phase3_shapeit2_mvncall_integrated_v5a.20130502.genotypes.vcf.gz --freq --keep ${POP}.txt --out freq_${POP}_chr${i}`
