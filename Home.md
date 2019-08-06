@@ -8,8 +8,9 @@ ALL.chr{CHR}.phase3_shapeit2_mvncall_integrated_v5.20130502.genotypes.vcf.gz.vcf
 
 ## prepare data for Berg and Coop
 ### Download 1000G VCF files
-`wget ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/integrated_call_samples_v3.20130502.ALL.panel`
-`for i in {1..22}`
+`wget ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/integrated_call_samples_v3.20130502.ALL.panel
+\n
+for i in {1..22}`
 `do` 
 `wget `ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/ALL.chr${i}.phase3_shapeit2_mvncall_integrated_v5a.20130502.genotypes.vcf.gz`
 `wget 
